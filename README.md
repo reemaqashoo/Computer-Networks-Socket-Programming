@@ -47,10 +47,3 @@ An academic project developed for the Computer Networks course (ENCS3320) at Bir
 
 ## Project Documentation
 This repository contains the project report, including implementation details, source code excerpts, screenshots, test cases, results, and technical discussions.
-
-## Academic Information
-- University: Birzeit University
-- Department: Electrical and Computer Engineering
-- Course: Computer Networks (ENCS3320)
-- Project: Socket Programming
-- Project Type: Collaborative Academic Project
